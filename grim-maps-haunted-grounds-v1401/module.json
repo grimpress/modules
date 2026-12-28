@@ -1,0 +1,67 @@
+{
+  "id": "grim-maps-haunted-grounds",
+  "title": "Grim Maps - Haunted Grounds",
+  "description": "<p>Step through an open cemetery gate, look across a chapel courtyard, or follow the lanterns into a flooded village.</p><p><strong>Grim Maps - Haunted Grounds</strong> contains 15 system-neutral battle maps with native Foundry walls, lighting and token vision. Each map uses a 34 × 44 square grid at 5 feet per square. Browse the illustrated gallery and import the scenes you need.</p>",
+  "version": "14.0.1",
+  "authors": [
+    {
+      "name": "Grim Press",
+      "url": "https://www.grimpress.net"
+    }
+  ],
+  "url": "https://www.grimpress.net",
+  "bugs": "https://discord.gg/grimpress",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "packs": [
+    {
+      "name": "scenes",
+      "label": "Haunted Grounds Scenes",
+      "type": "Scene",
+      "path": "packs/scenes",
+      "banner": "modules/grim-maps-haunted-grounds/resources/scenes.webp",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "journal",
+      "label": "Haunted Grounds Journal",
+      "type": "JournalEntry",
+      "path": "packs/journal",
+      "banner": "modules/grim-maps-haunted-grounds/resources/journal.webp",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Grim Maps - Haunted Grounds",
+      "sorting": "m",
+      "packs": [
+        "scenes",
+        "journal"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "type": "cover",
+      "caption": "Cover",
+      "url": "modules/grim-maps-haunted-grounds/maps/cover.webp",
+      "thumbnail": "modules/grim-maps-haunted-grounds/resources/cover-thumbnail.webp"
+    },
+    {
+      "type": "setup",
+      "caption": "Grim Maps - Haunted Grounds",
+      "thumbnail": "modules/grim-maps-haunted-grounds/resources/cover-thumbnail.webp"
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/grimpress/modules/main/grim-maps-haunted-grounds-v1401/module.json",
+  "protected": true
+}
