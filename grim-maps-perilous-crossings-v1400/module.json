@@ -1,0 +1,67 @@
+{
+  "id": "grim-maps-perilous-crossings",
+  "title": "Grim Maps - Perilous Crossings",
+  "description": "<p>Cross a gorge on a rope bridge, follow the stone walkways of an old aqueduct, or bring a ferry alongside a wooded landing.</p><p><strong>Grim Maps - Perilous Crossings</strong> contains 15 system-neutral battle maps with native Foundry walls, lighting and token vision. Each map uses a 34 × 44 square grid at 5 feet per square. Browse the illustrated gallery and import the scenes you need.</p>",
+  "version": "14.0.0",
+  "authors": [
+    {
+      "name": "Grim Press",
+      "url": "https://www.grimpress.net"
+    }
+  ],
+  "url": "https://www.grimpress.net",
+  "bugs": "https://discord.gg/grimpress",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "packs": [
+    {
+      "name": "scenes",
+      "label": "Perilous Crossings Scenes",
+      "type": "Scene",
+      "path": "packs/scenes",
+      "banner": "modules/grim-maps-perilous-crossings/resources/scenes.webp",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "journal",
+      "label": "Perilous Crossings Journal",
+      "type": "JournalEntry",
+      "path": "packs/journal",
+      "banner": "modules/grim-maps-perilous-crossings/resources/journal.webp",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Grim Maps - Perilous Crossings",
+      "sorting": "m",
+      "packs": [
+        "scenes",
+        "journal"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "type": "cover",
+      "caption": "Cover",
+      "url": "modules/grim-maps-perilous-crossings/maps/cover.webp",
+      "thumbnail": "modules/grim-maps-perilous-crossings/resources/cover-thumbnail.webp"
+    },
+    {
+      "type": "setup",
+      "caption": "Grim Maps - Perilous Crossings",
+      "thumbnail": "modules/grim-maps-perilous-crossings/resources/cover-thumbnail.webp"
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/grimpress/modules/main/grim-maps-perilous-crossings-v1400/module.json",
+  "protected": true
+}
